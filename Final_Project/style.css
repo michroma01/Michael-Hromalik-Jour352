@@ -45,3 +45,12 @@ iframe {
     border: 1px solid #ccc;
     margin: 20px 0;
 }
+
+.hero-container {
+    position: relative;
+    text-align: center;
+    color: white;
+    font-size: 2em;
+    background-color: black;
+    padding: 20px;
+}
