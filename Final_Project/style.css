@@ -57,3 +57,10 @@ iframe {
     align-items: center;
     justify-content: center;
 }
+
+.headline-container {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
