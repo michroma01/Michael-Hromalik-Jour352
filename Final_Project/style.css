@@ -53,10 +53,8 @@ iframe {
 
 .cover-image {
     background-image: url('Wireframe - Final Project (2).png');
-    position: relative;
     width: 100%;
     height: 100%;
-    background-position: center;
     align-items: center;
 }
 
