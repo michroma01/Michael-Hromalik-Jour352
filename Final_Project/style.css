@@ -1,3 +1,8 @@
+.navbar {
+    background-color: white;
+    color: purple;
+}
+
 .headline {
     font-size: 3em;
     font-weight: 700;
