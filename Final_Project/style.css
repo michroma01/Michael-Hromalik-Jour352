@@ -29,12 +29,6 @@ p {
     line-height: 180%;
 }
 
-.img-fluid {
-    max-width: 100%;
-    height: auto;
-    align-items: center;
-}
-
 figcaption {
     font-size: 0.8em;
     text-align: center;
