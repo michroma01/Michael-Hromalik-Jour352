@@ -57,6 +57,7 @@ iframe {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    position: relative;
 }
 
 .headline-container {
@@ -64,6 +65,10 @@ iframe {
     color: white;
     padding: 20px;
     background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 .hero-hed {
