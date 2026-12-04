@@ -75,7 +75,8 @@ iframe {
 }
 
 .Gabby_Williams {
-    max-width: fit-content;
+    width: fit-content;
     height: auto;
     align-items: center;
+    overflow: hidden;
 }
