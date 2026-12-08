@@ -8,27 +8,6 @@ html, body {
     margin: 0;
 }
 
-.headline {
-    font-size: 3em;
-    font-weight: 700;
-    text-align: center;
-    font-family: "Montserrat", sans-serif;
-}
-
-.byline {
-    font-size: 1em;
-    text-transform: uppercase;
-    font-family: "Montserrat", sans-serif;
-    text-align: center;
-}
-
-.chapter {
-    font-size: 2.5em;
-    font-weight: 700;
-    text-align: left;
-    font-family: "Montserrat", sans-serif;
-}
-
 p {
     font-family: sans-serif, georgia;
     line-height: 180%;
@@ -84,6 +63,11 @@ iframe {
 }
 
 .hero-sub {
+    font-size: 1.5em;
+    color: white;
+}
+
+.hero-byline {
     font-size: 0.5em;
     color: white;
 }
