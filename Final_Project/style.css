@@ -56,19 +56,19 @@ iframe {
 }
 
 .hero-hed {
-    font-size: 3.5em;
+    font-size: 3em;
     font-weight: bold;
     margin:10px;
     color: white;
 }
 
 .hero-sub {
-    font-size: 1.5em;
+    font-size: 2em;
     color: white;
 }
 
 .hero-byline {
-    font-size: 0.5em;
+    font-size: 1.5em;
     color: white;
 }
 
