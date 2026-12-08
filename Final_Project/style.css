@@ -95,6 +95,6 @@ blockquote {
     color: purple;
 }
 
-San_Francisco {
-    font-style: bold;
+style {
+    border-bottom: 0px solid #ccc;
 }
