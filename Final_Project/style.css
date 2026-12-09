@@ -27,6 +27,7 @@ iframe {
     padding: 15px;
     border: 1px solid #ccc;
     margin: 20px 0;
+    height: 400px;
 }
 
 .cover-image {
