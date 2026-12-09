@@ -24,12 +24,11 @@ figcaption {
 }
 
 iframe {
-    padding: 15px;
     border: 1px solid #ccc;
     margin: auto;
     height: auto;
     width: 100%;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .cover-image {
