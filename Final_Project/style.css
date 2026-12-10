@@ -1,7 +1,5 @@
-.navbar navbar-expand-lg bg-dark {
-    background-color: white;
+.container-fluid {
     color: purple;
-    color:blue
 }
 
 html, body {
