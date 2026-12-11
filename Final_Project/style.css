@@ -89,6 +89,13 @@ iframe {
     overflow: hidden;
 }
 
+.Valkyries_confetti {
+    max-width: 100%;
+    height: auto;
+    align-items: center;
+    overflow: hidden;
+}
+
 blockquote {
     font-size: 40px;
     font-style: italic;
