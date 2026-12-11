@@ -7,6 +7,7 @@ html, body {
     font-size: 1.5em;
     font-weight: bold;
     font-family: 'Timmana', sans-serif;
+    align-items: center;
 }
 
 p {
