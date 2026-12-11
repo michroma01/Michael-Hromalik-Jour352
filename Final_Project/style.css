@@ -3,12 +3,6 @@ html, body {
     margin: 0;
 }
 
-.navbar-brand {
-    text-align: center;
-    font-size: 1.5em;
-    font-weight: bold;
-}
-
 p {
     font-family: sans-serif, georgia;
     line-height: 180%;
