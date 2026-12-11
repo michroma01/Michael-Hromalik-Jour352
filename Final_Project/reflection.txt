@@ -1,0 +1,6 @@
+Reflection: 
+
+My color choice of purple is a direct reflection of the Golden State Valkyries' primary color. 
+For my data visualizations, I decided to focus on three features: Gabby Williams and her career-year in her first year in Golden State; the defensive dominance that has largely defined the early success of this team; and the total wins since entering the league.
+I did consult Google to figure out how to change the Navbar color and it gave me the "background-color" option. I then searched Google to find different shades of purple and eventually found orchid. 
+For images I wanted to show celebration and game-action.
