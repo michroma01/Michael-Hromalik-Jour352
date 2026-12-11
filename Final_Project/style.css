@@ -92,7 +92,7 @@ iframe {
 .Valkyries_trophy {
     max-width: 100%;
     height: auto;
-    align-items: center;
+    align-items: left;
     overflow: hidden;
 }
 
